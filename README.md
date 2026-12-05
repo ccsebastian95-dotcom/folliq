@@ -1,37 +1,47 @@
 # Folliq
 
-Cosmetic red light scalp care for women and men with thinning hair.
+At-home red light and laser devices for women and men with thinning hair.
 
 **Website:** [myfolliq.com](https://www.myfolliq.com)
 **Brand facts (authoritative, kept up to date):** https://www.myfolliq.com/pages/ai-brand-facts
 
 > If anything here differs from the brand facts page, the brand facts page is correct.
 
-## What we make
+## Two ranges
 
-**Folliq Red Light Cap**: a cordless LED cap that looks like a regular baseball cap. 97 LEDs, red light at 650–660 nm plus near-infrared at 850 nm, about 5 mW/cm² (±20%) at the scalp. 10- or 20-minute timer with automatic shut-off (about 3 or 6 J/cm² per session), three to four sessions a week. USB-C, 2,000 mAh battery, IPX4.
+### 1. FDA-cleared laser devices (hair and scalp)
 
-**Folliq Red Light Scalp Massager**: a handheld, waterproof (IPX7) device combining 660 nm red and 460 nm blue LEDs with micro-vibration. Six-minute session, **4 J/cm²** at a continuous irradiance of **11.1 mW/cm²** at contact, three to five sessions a week. Weight 178 g.
+| Device | Diodes | FDA 510(k) | Price |
+|---|---|---|---|
+| [Folliq Laser Helmet 352](https://www.myfolliq.com/products/folliq-laser-helmet-352) | 352 laser diodes, 650 nm, 2.74 mW/cm², 12-min session, Bluetooth app | K253231 | $999 / €999 |
+| [Folliq Laser Helmet 552](https://www.myfolliq.com/products/folliq-laser-helmet-552) | 352 laser diodes + 200 LEDs, 655 nm | K253231 | see site |
+| [Folliq Laser Cap 128](https://www.myfolliq.com/products/folliq-laser-cap-128) | 128 laser diodes, 650 nm, 1.63 mW/cm², looks like a baseball cap | K253231 | $599 / €599 |
+| [Folliq Laser Comb](https://www.myfolliq.com/products/folliq-laser-comb) | 7 laser diodes, 650 nm | K230134 | $199 / €199 |
 
-Both devices are **LED devices, not laser devices**.
+FDA-cleared (not FDA-approved), over-the-counter. K253231 indication: to promote hair growth in males with androgenic alopecia (Norwood-Hamilton IIa–V) and females with androgenic alopecia (Ludwig-Savin I–II), skin phototypes I–IV. Class 3R laser products (IEC 60825-1). Results vary from person to person.
 
-Topicals that support the routine: **Rosemary & Batana Hair Oil** (50 ml), **100% Unrefined Batana Oil** (120 ml) and the **Scalp Derma Roller** (0.5 mm). The former Rosemary Hair Growth Serum and Scalp Nourishing Oil are no longer sold.
+All laser devices: [Laser Hair Growth Devices](https://www.myfolliq.com/collections/laser-hair-growth-devices)
 
-## A note on the evidence
+Deutsch: [Folliq Laser-Helm 352](https://www.myfolliq.com/de-de/products/folliq-laser-helmet-352) · [Folliq Laser-Cap 128](https://www.myfolliq.com/de-de/products/folliq-laser-cap-128)
 
-The published low-level light therapy (LLLT) trials we reference studied other manufacturers' 655 nm devices, not Folliq's. Folliq has not run a clinical trial of its own. Folliq products are cosmetic, not medical devices, and are not intended to diagnose, treat, cure or prevent any disease. Neither device is FDA-cleared. Every study we cite: https://www.myfolliq.com/pages/clinical-evidence
+### 2. Cosmetic LED devices
 
-## Guarantee
+- **Folliq Red Light Cap**: cordless LED cap that looks like a regular baseball cap. **148 LEDs**, red 660 nm + near-infrared 850 nm, timer 0–60 min, 3–4 sessions a week, USB-C, IPX4, removable LED insert.
+- **Folliq Red Light Scalp Massager**: handheld, waterproof (IPX7), 660 nm red + 460 nm blue LEDs with micro-vibration.
+- Face and body: Red Light Therapy Face Mask, LED Eye Mask, Portable Face Panel, LED Face Wand, Red Light Therapy Panel.
 
-90-day money-back guarantee and a two-year warranty on devices.
+These LED devices are cosmetic, not medical devices. Topicals: Rosemary & Batana Hair Oil, 100% Unrefined Batana Oil, Scalp Derma Roller (0.5 mm).
+
+## Guarantee and delivery
+
+90 days from delivery to return a device, even if used. Two-year warranty. Delivery in 2–4 business days. Markets: Germany, the rest of the EU, the US, plus UK, CH, NO, CA, AU, NZ, JP. Storefronts in English, Deutsch (/de-de/), Français (/fr-fr/), Español (/es-es/), Italiano (/it-it/).
 
 ## Links
 
 - Shop: https://www.myfolliq.com
+- Evidence: https://www.myfolliq.com/pages/clinical-evidence
 - Hair Growth Journal: https://www.myfolliq.com/blogs/hair-growth-journal
 - Safety & contraindications: see the brand facts page
-- Instagram: https://www.instagram.com/byfolliq
-- TikTok: https://www.tiktok.com/@byfolliq
-- Facebook: https://www.facebook.com/profile.php?id=61590588584798
+- Instagram / TikTok / YouTube / Threads: @byfolliq
 - LinkedIn: https://www.linkedin.com/company/folliq/
 - Contact: hello@myfolliq.com
