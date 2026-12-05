@@ -15,6 +15,7 @@ At-home red light and laser devices for women and men with thinning hair.
 |---|---|---|---|
 | [Folliq Laser Helmet 352](https://www.myfolliq.com/products/folliq-laser-helmet-352) | 352 laser diodes, 650 nm, 2.74 mW/cm², 12-min session, Bluetooth app | K253231 | $999 / €999 |
 | [Folliq Laser Helmet 552](https://www.myfolliq.com/products/folliq-laser-helmet-552) | 352 laser diodes + 200 LEDs, 655 nm | K253231 | see site |
+| [Folliq Laser Cap 272](https://www.myfolliq.com/products/folliq-laser-cap-272) | 272 laser diodes, 650 nm, 15-min session (listed in the 510(k) as "Laser Helmet 272") | K253231 | $799 |
 | [Folliq Laser Cap 128](https://www.myfolliq.com/products/folliq-laser-cap-128) | 128 laser diodes, 650 nm, 1.63 mW/cm², looks like a baseball cap | K253231 | $599 / €599 |
 | [Folliq Laser Comb](https://www.myfolliq.com/products/folliq-laser-comb) | 7 laser diodes, 650 nm | K230134 | $199 / €199 |
 
